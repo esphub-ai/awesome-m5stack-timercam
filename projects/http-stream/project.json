@@ -1,0 +1,15 @@
+{
+  "id": "107d5b04-cef5-4e0b-8243-aec21213881c",
+  "name": "TimerCam HTTP MJPEG Stream",
+  "description": "Run the official M5Stack TimerCam ESP-IDF HTTP camera streaming firmware serving live OV3660 MJPEG video at http://<IP>/stream over EspHub-managed Wi-Fi.",
+  "boards": [
+    "m5stack/timercam",
+    "m5stack/timercam-f",
+    "m5stack/timercam-x"
+  ],
+  "upstream": "https://github.com/m5stack/M5_Camera_Examples/tree/3939b857081fbd7742ac0c93a2a4d7db13dc62f8/idf/http-stream",
+  "tags": [
+    "factory"
+  ],
+  "author_id": "m5stack"
+}

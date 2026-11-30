@@ -1,0 +1,27 @@
+diff --git a/idf/http-stream/main/http-stream.c b/idf/http-stream/main/http-stream.c
+index e0b79f9..83d92c0 100644
+--- a/idf/http-stream/main/http-stream.c
++++ b/idf/http-stream/main/http-stream.c
+@@ -294,12 +294,7 @@ void app_main()
+     }
+ #endif
+ 
+-    esp_err_t ret = nvs_flash_init();
+-    if (ret == ESP_ERR_NVS_NO_FREE_PAGES || ret == ESP_ERR_NVS_NEW_VERSION_FOUND) {
+-        ESP_ERROR_CHECK(nvs_flash_erase());
+-        ret = nvs_flash_init();
+-    }
+-    ESP_ERROR_CHECK(ret);
++    ESP_ERROR_CHECK(nvs_flash_init());
+ 
+     // initialize the camera
+     if (ESP_OK != init_camera()) {
+@@ -310,7 +305,7 @@ void app_main()
+     sensor_t *s = esp_camera_sensor_get();
+     s->set_vflip(s, 1);
+ 
+-    wifi_init_sta();
++    (void)wifi_init_sta;
+ 
+     httpd_uri_t stream = {
+         .uri = "/stream",

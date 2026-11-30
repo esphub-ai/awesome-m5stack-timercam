@@ -1,0 +1,42 @@
+menu "M5 Camera Model Select"
+    choice M5_CAMERA_MODEL
+        prompt "Select M5 Camera Model"
+        default TIMER_CAMERA_X_F
+        config M5_CAMERA_X_F
+            bool "M5 Camera X/F"
+        config TIMER_CAMERA_X_F
+            bool "Timer Camera X/F"
+        config UNIT_CAM
+            bool "Unit Cam"
+    endchoice
+endmenu
+
+menu "I2C Manager Settings"
+    config HAVE_I2C_MANAGER
+        bool "Have I2C Manager"
+        default y
+    config I2C_MANAGER_0_ENABLED
+        bool "Enable I2C Port 0"
+        default y
+    config I2C_MANAGER_0_SDA
+        int "I2C Port 0 SDA GPIO"
+        default 12
+    config I2C_MANAGER_0_SCL
+        int "I2C Port 0 SCL GPIO"
+        default 14
+    config I2C_MANAGER_0_FREQ_HZ
+        int "I2C Port 0 Frequency (Hz)"
+        default 400000
+    config I2C_MANAGER_0_TIMEOUT
+        int "I2C Port 0 Timeout (ms)"
+        default 20
+    config I2C_MANAGER_0_LOCK_TIMEOUT
+        int "I2C Port 0 Lock Timeout (ms)"
+        default 50
+    config I2C_MANAGER_0_PULLUPS
+        bool "I2C Port 0 Internal Pullups"
+        default n
+    config I2C_MANAGER_I2CDEV
+        bool "i2cdev compatibility"
+        default y
+endmenu

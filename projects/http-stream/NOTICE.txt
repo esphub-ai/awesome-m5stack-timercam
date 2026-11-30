@@ -1,0 +1,2 @@
+Upstream source: https://github.com/m5stack/M5_Camera_Examples (commit 3939b857081fbd7742ac0c93a2a4d7db13dc62f8, MIT License)
+Submodule: https://github.com/m5stack/i2c_manager (commit fcdabe70391d0fafc4bbfda7b1f388eb84ccc828, MIT License)

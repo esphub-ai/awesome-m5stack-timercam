@@ -1,0 +1,3 @@
+dependencies:
+  timercam_stream:
+    path: "${EH_PROJECT_DIR}/timercam_stream"
