@@ -11,5 +11,11 @@
   "tags": [
     "factory"
   ],
-  "author_id": "m5stack"
+  "author_id": "m5stack",
+  "images": [
+    {
+      "file": "images/cover.png",
+      "is_cover": true
+    }
+  ]
 }
